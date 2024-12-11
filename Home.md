@@ -1,1 +1,1 @@
-Welcome to the simple-web-site wiki!
+Allure Report:https://mysimplewebsite.blob.core.windows.net/allure-report/index.html
